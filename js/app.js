@@ -60,6 +60,9 @@
     writeLS(FAV_KEY, list);
   }
 
+  function plural(n, one, few) {
+    return (n >= 2 && n <= 10) ? few : one;
+  }
   function card(href, title, sub) {
     return el("a", { class: "card link", href: href }, [
       el("p", { class: "card-title", text: title }),
@@ -72,8 +75,8 @@
     frag.appendChild(el("h1", { text: "MediCore" }));
     frag.appendChild(el("p", { class: "muted", text: "مرجع تمريضي سريع، شغّال أوفلاين: أمراض القلب والأجهزة والمهارات." }));
     frag.appendChild(el("div", { class: "grid two" }, [
-      card("#/diseases", "أمراض القلب", DATA.diseases.length + " حالة — أعراض، تطور، بروتوكول تمريضي، وعلامات خطر"),
-      card("#/skills", "الأجهزة والمهارات", DATA.skills.length + " مهارة — خطوات عملية بالترتيب"),
+      card("#/diseases", "أمراض القلب", DATA.diseases.length + " " + plural(DATA.diseases.length, "حالة", "حالات") + " — أعراض، تطور، بروتوكول تمريضي، وعلامات خطر"),
+      card("#/skills", "الأجهزة والمهارات", DATA.skills.length + " " + plural(DATA.skills.length, "مهارة", "مهارات") + " — خطوات عملية بالترتيب"),
       card("#/check", "ابدأ من الأعراض", "اختار الأعراض اللي شايفها والتطبيق يرتب الاحتمالات"),
       card("#/search", "بحث", "دوّر في الأمراض والمهارات والمعلومات")
     ]));
