@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#0b3d3b"/>
+  <path d="M28 108h26l12-26 16 52 14-38 10 12h58" fill="none" stroke="#4fd1b8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="58" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#e8f1ee" text-anchor="middle">MediCore</text>
+</svg>
